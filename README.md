@@ -94,11 +94,11 @@
 ### ⚡ Recent Open-Source Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9](https://github.com/cajuuh/gitpulse/pull/9) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
-2. ℹ️ Assigned PR [#8](https://github.com/cajuuh/gitpulse/pull/8) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
-3. ℹ️ Labeled PR [#8](https://github.com/cajuuh/gitpulse/pull/8) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
-4. ℹ️ Labeled PR [#8](https://github.com/cajuuh/gitpulse/pull/8) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
-5. 💪 Opened PR [#8](https://github.com/cajuuh/gitpulse/pull/8) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
+1. 🎉 Merged PR [#9](https://github.com/cajuuh/gitpulse/pull/9) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
+2. 🎉 Merged PR [#7](https://github.com/cajuuh/gitpulse/pull/7) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
+3. 🎉 Merged PR [#8](https://github.com/cajuuh/gitpulse/pull/8) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
+4. 💪 Opened PR [#9](https://github.com/cajuuh/gitpulse/pull/9) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
+5. ℹ️ Assigned PR [#8](https://github.com/cajuuh/gitpulse/pull/8) in [cajuuh/gitpulse](https://github.com/cajuuh/gitpulse)
 <!--END_SECTION:activity-->
 
 
